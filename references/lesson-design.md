@@ -23,6 +23,10 @@ Each substantive activity must include:
 
 Debrief the assumption and evidence, not the player's intelligence, morality or willingness to agree. Game scores and winning are not critical-thinking grades. Use symbolic points only unless the teacher separately specifies a suitable alternative.
 
+## When transfer is a learning goal
+
+Identify the subject knowledge learners need and the reasoning two different cases share. Model the strategy across both cases, reduce the cue with practice, then give a fresh case without naming the strategy. Keep the first explanation and record any help given. If a student struggles, check separately whether they recognized the strategy and whether they knew which facts mattered. A delayed task can check retention. See the [Willingham reading note](willingham-transfer.en.md) and [繁體中文示例](willingham-transfer.zh-TW.md) for a worked example with a staged reveal.
+
 ## Assemble the session
 
 Use [the bilingual 120-minute lesson](../teaching/lesson-120.en.md) as a working example; it also gives a 50-minute adaptation. Operational game rules live once in [activity cards](../teaching/activity-cards.en.md) and their Chinese translation. Select activities to meet the objectives and budget rather than running every game.

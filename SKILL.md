@@ -75,6 +75,7 @@ In **design-lesson**, deliver observable learning objectives, a time-balanced ag
 - For AI prompt/source appraisal: [AI judgment](references/ai-judgment.md), [question frameworks](references/question-frameworks.md), and the [worked example](examples/ai-judgment.en.md).
 - For teaching AI judgment: [50-minute lab](teaching/ai-judgment-lab.en.md) and [optional worksheet](templates/ai-research-check.en.md), with Chinese counterparts linked there.
 - For classroom games and teaching transfer: [course activities](references/course-activities.md).
+- For transfer to unfamiliar problems, use the Willingham reading note ([English](references/willingham-transfer.en.md) / [繁體中文](references/willingham-transfer.zh-TW.md)) to distinguish recognizing when a strategy applies from having the subject knowledge to apply it.
 - For complete course-activity preparation: [lesson-design rules](references/lesson-design.md), [120-minute lesson](teaching/lesson-120.en.md), [activity cards](teaching/activity-cards.en.md), and [lesson template](templates/lesson-plan.en.md), with Chinese counterparts linked there.
 - For a worked historical appraisal: [serving bowls](examples/serving-bowl.en.md).
 - For sufficiency versus mechanism: [light response](examples/light-response.en.md).

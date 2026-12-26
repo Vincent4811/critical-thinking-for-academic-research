@@ -10,6 +10,10 @@ A portable research-reasoning skill built from Vincent's **Critical Thinking for
 
 The outcome is an answerable question, an explicit evidence boundary, and a next check that can change the judgment. Agreement, novelty, and rewriting are not success requirements.
 
+## Will students use the strategy in a new setting?
+
+A student can say “consider alternatives” and still overlook portion size when lunch waste falls. The [reading note on Willingham (2008)](references/willingham-transfer.en.md) connects domain knowledge, metacognitive cues and transfer. A classroom example shows how to fade prompts and look for independent judgment. [繁體中文](references/willingham-transfer.zh-TW.md)
+
 ## New in 0.3.0: keep your judgment in the loop
 
 An AI answer can sound convincing before you have checked its premise or sources. This update turns selected ideas from **Thinking Critically with AI** into an operational workflow, with attribution and limitations in [the source map](references/source-map.md). This is teaching guidance, not a claim of measured learning gains or journal endorsement.

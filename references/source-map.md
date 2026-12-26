@@ -1,6 +1,6 @@
 # Source map and adaptation record
 
-Prepared 2026-10-20. Page numbers below are **PDF page indices**, not journal pagination. Course PDFs were provided for this task and visually reviewed after text extraction proved incomplete. They are not distributed in this package. The methods are attributed to Vincent's course; no institutional endorsement is implied.
+Prepared 2026-10-20. Course source page numbers are **PDF page indices**. Journal sources use printed pages where indicated. Course PDFs were provided for this task and visually reviewed after text extraction proved incomplete. They are not distributed in this package. The methods are attributed to Vincent's course; no institutional endorsement is implied.
 
 ## Private course sources, public provenance only
 
@@ -66,3 +66,15 @@ Qualification decisions: the package does not adopt categorical promises that a 
 The pack cites Hosseini et al., *Formulating research questions for evidence-based studies*, Journal of Medicine, Surgery, and Public Health 2 (2024), 100046, DOI 10.1016/j.glmedi.2023.100046, as further reading on frameworks. This is a citation reported by the pack; its full text was not independently audited for this release, and no framework-performance claim is based on it.
 
 Related context, not a design validation: Messeri L, Crockett MJ. *Artificial intelligence and illusions of understanding in scientific research*. Nature. 2024;627:49–58. DOI [10.1038/s41586-024-07146-0](https://doi.org/10.1038/s41586-024-07146-0); [PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/38448693/). The accessible abstract was checked; publisher full text was unavailable through the reading route. This Perspective discusses risks to scientific understanding and diversity. It neither tests nor endorses this package. It is distinct from the non-peer-reviewed Consensus teaching pack.
+
+## Willingham on teaching for transfer
+
+Daniel T. Willingham (2008). [Critical Thinking: Why Is It So Hard to Teach?](https://doi.org/10.3200/AEPR.109.4.21-32) *Arts Education Policy Review, 109*(4), 21–32. The journal reprints the Summer 2007 *American Educator* article. The supplied journal PDF was checked on 2026-12-26. Its citation page gives the 2008 issue year and a separate 2010 online date.
+
+| Printed pages | What informs the [English note](willingham-transfer.en.md) and [繁體中文筆記](willingham-transfer.zh-TW.md) |
+| --- | --- |
+| 21–23 | Domain knowledge, surface and deep structure, and the limits of a hint. The garden and band comparison (19% and 35%) is Willingham's account of Novick and Holyoak (1991), endnote 4. |
+| 24–26 | Recognizing when to reason scientifically, choosing relevant variables and hypotheses, and interpreting unexpected observations. The seven-month example comes from Willingham's account of Chen and Klahr (1999), endnote 14. Note †† qualifies the claim about expertise. |
+| 27–29, Appendices A–C | Effective, novel, self-directed thinking, limits of program evaluations, subject-based examples for all learners and gradual withdrawal of prompts. |
+
+The article synthesizes earlier research. The underlying studies were not independently reanalyzed or verified here. The bakery, late-work and school-lunch cases are original fictional illustrations for [lesson design](lesson-design.md). The article provides no evidence of learning gains from these activities or this package.
