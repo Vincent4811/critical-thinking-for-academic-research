@@ -27,7 +27,8 @@ def run(root: Path, scratch: Path | None) -> list[dict]:
     if public_errors:
         raise AssertionError(f'Public HTTPS path was rejected: {public_errors}')
     results = []
-    for kind in ('broken_link', 'private_path', 'private_unix_path', 'invalid_pin', 'fixture_mismatch', 'private_binary', 'populated_worksheet'):
+    for kind in ('broken_link', 'private_path', 'private_unix_path', 'invalid_pin', 'fixture_mismatch', 'private_binary', 'populated_worksheet',
+                 'missing_study_id', 'duplicate_search_header', 'missing_review_translation'):
         # Retain isolated fixtures for inspection; no recursive cleanup/deletion.
         trial = Path(tempfile.mkdtemp(prefix='art-validator-', dir=scratch)) / root.name
         shutil.copytree(root, trial, ignore=shutil.ignore_patterns('desktop.ini', '__pycache__', '.git'))
@@ -58,6 +59,18 @@ def run(root: Path, scratch: Path | None) -> list[dict]:
         elif kind == 'private_binary':
             (trial / 'private-source.pdf').write_bytes(b'fictional-check-only')
             expected = 'Unapproved binary/private artifact'
+        elif kind == 'missing_study_id':
+            file = trial / 'templates' / 'review-results.csv'
+            file.write_text(file.read_text(encoding='utf-8').replace('study_id,', ''), encoding='utf-8')
+            expected = 'Missing worksheet headers: review-results.csv'
+        elif kind == 'duplicate_search_header':
+            file = trial / 'templates' / 'search-log.csv'
+            file.write_text('source,' + file.read_text(encoding='utf-8'), encoding='utf-8')
+            expected = 'Duplicate or empty worksheet header: search-log.csv'
+        elif kind == 'missing_review_translation':
+            file = trial / 'references' / 'literature-review.zh-TW.md'
+            file.rename(file.with_suffix('.missing'))
+            expected = 'Missing language pair: references/literature-review.zh-TW.md'
         else:
             with (trial / 'templates' / 'revision-log.csv').open('a', encoding='utf-8') as stream:
                 stream.write('test,test,test,test,test,test,test,test\n')

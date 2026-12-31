@@ -16,7 +16,7 @@ To check that the validator rejects real packaging defects:
 python evals/test_validator.py
 ```
 
-The seven negative tests mutate only newly created temporary copies. A separate acceptance check ensures a public HTTPS resource URL is not misclassified as a private filesystem path. They deliberately retain those copies for inspection. An optional `--scratch` directory must be outside this package.
+The ten negative tests mutate only newly created temporary copies. A separate acceptance check ensures a public HTTPS resource URL is not misclassified as a private filesystem path. They deliberately retain those copies for inspection. An optional `--scratch` directory must be outside this package.
 
 Version 0.2.0 also checks the bilingual lesson schedules, optional-game timing and symbolic game logic:
 
@@ -27,6 +27,8 @@ python evals/test_lesson_design.py
 These are arithmetic/consistency checks on the designed activities, not a test of real behavior or learning efficacy. B13–B16 add teacher-facing design scenarios, distinct from live learner coaching.
 
 Version 0.3.0 extends the same lesson check to the bilingual 50-minute AI lab, pair/triad explanation budgets and the 15-minute replacement. B17–B24 add AI-assisted inquiry scenarios: prompt presupposition, valid causal targets, dataset dependence and vote counts, qualitative scope, learner turns, offline teaching, review-method boundaries and abstract-only checking. Historical B01–B16 responses remain labeled by their original version; adding cases does not mean they have been executed.
+
+Version 0.4.0 adds tests for an absent study identifier, a duplicate search field and a missing translation. The lesson check also compares both 20-minute review schedules. Cases B25–B28 cover an intervention review plan, a scoping review, an offline EMI lesson and live coaching. For B25 and B26, check that tool choices follow the question and access limits. For B27 and B28, check whether the format fits the person asking.
 
 ## Diagram check
 

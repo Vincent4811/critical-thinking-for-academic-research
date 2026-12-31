@@ -45,6 +45,8 @@ Preserve conceptual alternatives: a classroom game's equilibrium assumptions are
 
 Use [the AI judgment lab](../teaching/ai-judgment-lab.en.md) for prompt comparison, passage-level checking, interpretation of a body of evidence, explanation with AI set aside, and an actual decision log. Its offline packets are explicitly fictional. An explanation may be spoken, written, drawn or appropriately supported; assess source alignment and limits, not fluency. The 15-minute option replaces the existing lab and preserves the total; do not add it on top of an already full schedule.
 
+For a literature review lesson, use the [20-minute screening exercise](../teaching/literature-review.en.md) or [繁體中文教案](../teaching/literature-review.zh-TW.md). Students distinguish duplicate records from companion reports, then check the actual outcome. Select a different decision from the [review guide](literature-review.en.md) when the objective is search or synthesis. Adjust the surrounding agenda to fit.
+
 ## Assess and close
 
 Compare the learner's initial and final explanations using [the existing four-dimension rubric](../evals/rubric.md), with a reason for each judgment. Retention can be good reasoning; a changed answer alone is not improvement. Do not claim a validated ability score or learning gain from these worksheets.

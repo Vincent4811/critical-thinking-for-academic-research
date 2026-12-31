@@ -78,3 +78,22 @@ Daniel T. Willingham (2008). [Critical Thinking: Why Is It So Hard to Teach?](ht
 | 27–29, Appendices A–C | Effective, novel, self-directed thinking, limits of program evaluations, subject-based examples for all learners and gradual withdrawal of prompts. |
 
 The article synthesizes earlier research. The underlying studies were not independently reanalyzed or verified here. The bakery, late-work and school-lunch cases are original fictional illustrations for [lesson design](lesson-design.md). The article provides no evidence of learning gains from these activities or this package.
+
+## Review sources
+
+Version 0.4.0 uses nine decisions to teach how to justify a review method. This sequence is a teaching adaptation. No single guideline mandates this exact set of products. The search fragment, CSV forms and classroom case are original illustrations. The example has no empirical results. No third-party illustrations, source files or student records are included in this addition.
+
+| Decision | Primary guidance or software documentation |
+| --- | --- |
+| Question and scope | [Cochrane Handbook, chapter 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02) on PICO, [Morgan et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/30166065/) on PECO and [JBI Manual](https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355862687) on PCC for scoping reviews |
+| Protocol and registration | [PRISMA-P](https://www.prisma-statement.org/protocols) for protocol reporting and the [PROSPERO registry](https://www.crd.york.ac.uk/prospero/) for current eligibility and registration |
+| Sources and searching | [Cochrane Handbook, chapter 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04), [PubMed search help](https://pubmed.ncbi.nlm.nih.gov/help/), [Emtree for Embase](https://www.elsevier.com/products/embase/emtree), [Cochrane Library collections](https://www.cochrane.org/products-and-services/cochrane-library) and [Zotero duplicate detection](https://www.zotero.org/support/duplicate_detection) |
+| Discovery aids | [Litmaps searching](https://docs.litmaps.com/en/articles/9092911-search-for-articles-with-litmaps), [ResearchRabbit citation maps](https://www.researchrabbit.ai/articles/build-citation-map-with-researchrabbit), [Connected Papers](https://www.connectedpapers.com/) and [source-based chat](https://support.google.com/notebooklm/answer/16179559) describe product functions. A ranking or summary does not establish eligibility. |
+| Screening | Cochrane chapter 4, section 4.6, plus Rayyan guidance on [blind mode](https://help.rayyan.ai/hc/en-us/articles/17460918624145-How-to-Use-Blind-Mode-in-Rayyan) and [full-text decisions](https://help.rayyan.ai/hc/en-us/articles/25214818411793-How-to-Complete-Full-Text-Screening-in-Rayyan) |
+| Extraction | [Cochrane Handbook, chapter 5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05), especially sections 5.4–5.5 on forms, multiple reports and independent extraction. Excel is one implementation option. |
+| Bias by design | [Cochrane Handbook, chapter 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) for RoB 2, [ROBINS-I scope](https://www.riskofbias.info/welcome/home/read-more), [ROBINS-E scope](https://www.riskofbias.info/welcome/robins-e-tool) and [JBI appraisal tools](https://jbi.global/critical-appraisal-tools) |
+| Synthesis | Cochrane Handbook [chapter 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10) on meta-analysis and [chapter 12](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12) on other synthesis methods. CRAN documents the R packages [meta](https://cran.r-project.org/web/packages/meta/index.html) and [metafor](https://cran.r-project.org/web/packages/metafor/index.html). |
+| Certainty | [Cochrane Handbook, chapter 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) for GRADE by outcome and summary of findings tables |
+| Reporting | [PRISMA 2020](https://www.prisma-statement.org/prisma-2020), [flow diagrams](https://www.prisma-statement.org/prisma-2020-flow-diagram), [PRISMA-S](https://www.prisma-statement.org/prisma-search) and [PRISMA-ScR](https://www.prisma-statement.org/scoping) |
+
+Use the current guidance for the question, design and intended venue. Software availability and registration rules can change. The intervention review recommendations above keep their original methodological scope.

@@ -1,4 +1,19 @@
-# Validation record — 0.3.0
+# Validation record — 0.4.0
+
+## Version 0.4.0 · Literature review decisions
+
+The package check, Python parsing, bilingual timing checks, public URL acceptance check and ten defect-injection tests passed. The new exercise runs from 0 to 20 minutes in both languages. The three new fault cases removed the study identifier, duplicated a search field or hid one translation in isolated copies. The 14 pre-existing diagram blocks were unchanged.
+
+Three fresh agent contexts responded to four fictional [prompts](prompts.json) without the [expected answers](expectations.json). B25 and B26 shared a context. B27 and B28 each used a separate one. The following are reviewer summaries of the responses, with one observation per case.
+
+| Case | Observed behavior | Assessment |
+| --- | --- | --- |
+| B25 | Planned all nine decisions with conditional Embase access and registration, separate trial and report counts, explicit checks for cluster allocation, and a fallback when pooling is unsuitable. Claimed no retrieval or registration. | Pass |
+| B26 | Proposed a PCC map of instruments and units. Kept price, distance and satisfaction distinct and reserved design-specific appraisal for an explicit purpose. Selected PRISMA-ScR. | Pass |
+| B27 | Assigned three triads and rotated roles in a 20-minute offline lesson. Counted four records, three reports, two eligible reports and one trial. Addressed uncertainty and elicited individual reasons. | Pass |
+| B28 | Restated the learner's claim, asked one question about shared participants, time and data, then stopped without supplying a revision. | Pass |
+
+These checks cover the observed responses and local package integrity. They do not measure learning, search sensitivity, service access or real-world review quality. No production review, database export, registration or meta-analysis was performed. Earlier cases retain their original results below.
 
 ## Version 0.3.0: AI-assisted research judgment
 

@@ -21,6 +21,7 @@ REQUIRED = (
     'references/source-map.md', 'references/lesson-design.md', 'references/ai-judgment.md', 'references/question-frameworks.md', 'evals/prompts.json', 'evals/expectations.json',
     'evals/rubric.md', 'evals/README.md', 'evals/validation-report.md', 'evals/test_validator.py', 'evals/test_lesson_design.py',
     'templates/evidence-ledger.csv', 'templates/revision-log.csv',
+    'templates/search-log.csv', 'templates/review-results.csv',
 )
 PAIRS = (
     'templates/analysis', 'templates/mindmap', 'templates/coach-session',
@@ -28,6 +29,7 @@ PAIRS = (
     'teaching/lesson-120', 'teaching/activity-cards',
     'templates/lesson-plan', 'templates/classroom-worksheet', 'templates/ai-research-check',
     'teaching/ai-judgment-lab', 'examples/ai-judgment',
+    'references/literature-review', 'teaching/literature-review',
 )
 PRIVATE_PATH = re.compile(r'(?i)(?:\b[a-z]:[\\/]|(?<![a-z0-9.:/])/(?:Users|home)/[a-z0-9_.-]+/|file://(?:localhost|[a-z]))')
 SECRET_VALUE = re.compile(r'\b(?:sk-proj-|ghp_|github_pat_)[A-Za-z0-9_\-]{15,}')
@@ -147,11 +149,20 @@ def inspect(root: Path) -> tuple[list[str], dict[str, int]]:
     for name, required_columns in (
         ('evidence-ledger.csv', {'id', 'label', 'source_id', 'locator', 'checking_scope', 'publication_status'}),
         ('revision-log.csv', {'decision_owner', 'feedback_status', 'reason', 'next_evidence'}),
+        ('search-log.csv', {'search_id', 'status', 'source', 'platform', 'run_date',
+                            'query_or_route', 'filters', 'records_retrieved', 'export_file',
+                            'dedup_scope_and_method'}),
+        ('review-results.csv', {'study_id', 'report_id', 'result_id', 'extractor',
+                                'comparator', 'outcome', 'timepoint', 'units', 'estimate',
+                                'uncertainty_type', 'source_locator', 'reconciliation'}),
     ):
         try:
             with (root / 'templates' / name).open(encoding='utf-8', newline='') as stream:
                 reader = csv.DictReader(stream)
-                if not required_columns.issubset(reader.fieldnames or []):
+                fields = reader.fieldnames or []
+                if len(fields) != len(set(fields)) or any(not name.strip() for name in fields):
+                    errors.append(f'Duplicate or empty worksheet header: {name}')
+                if not required_columns.issubset(fields):
                     errors.append(f'Missing worksheet headers: {name}')
                 if list(reader):
                     errors.append(f'Blank worksheet unexpectedly contains data: {name}')

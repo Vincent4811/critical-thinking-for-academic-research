@@ -1,9 +1,9 @@
 ---
 name: critical-thinking-for-academic-research
-description: Analyze academic research reasoning, coach students through evidence-based revision, or design critical-thinking lessons and classroom activities, including responsible AI-assisted inquiry. Use for research-question clinics, evidence-aware MindMaps, and course activity design; not routine prose polishing or a full manuscript pipeline.
+description: Analyze academic research reasoning, coach students through evidence-based revision, or design critical-thinking lessons and classroom activities, including responsible AI-assisted inquiry. Use for research-question clinics, evidence-aware MindMaps, literature review planning and methods (文獻回顧、系統性回顧、範疇性回顧), and course or EMI activities on these topics. Exclude routine prose polishing and full manuscript production.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
   author: "Vincent"
 ---
 
@@ -21,6 +21,16 @@ Default to Traditional Chinese with Taiwan terminology; preserve technical ident
 - Respect an explicit mode. A teacher asking for a worked demonstration receives a labeled demonstration, not a fabricated student session. Do not ask the user to choose a mode when intent already identifies it.
 
 For substantive analyze/coach work, read [the workflow](references/workflow.md). For design-lesson, read its design reference and the workflow when connecting an activity to research reasoning. For a narrow question, use only the relevant habit; a full worksheet is not mandatory.
+
+## Connect literature review methods to the current decision
+
+For a literature review, targeted search, screening, extraction, synthesis or a lesson on these tasks, use the review guide in [繁體中文](references/literature-review.zh-TW.md) or [English](references/literature-review.en.md). Keep the selected mode. Identify the review purpose and design, then recommend the relevant tools by name with a reason, an output to check and any access or method limits. Preserve a supplied protocol and flag proposed amendments.
+
+- **analyze** — For a full systematic review plan, consider all nine decisions and explain conditional steps. For a narrower question or narrative review, give only the relevant part. Separate planned steps from observed results. Link the evidence to the claim, a credible alternative and the next check.
+- **coach** — Use a tool only to illuminate the learner's next decision. Preserve the initial reason, ask one question and wait.
+- **design-lesson** — Pick a decision students can defend and revisit. Adapt the [20-minute EMI exercise](teaching/literature-review.en.md) or [繁體中文教案](teaching/literature-review.zh-TW.md) when useful. Offer an offline route. Fit it inside the requested time.
+
+Treat review software as optional methods support, distinct from the thinking tools below. Do not equate AI suggestions with independent human decisions, infer that a named service was accessed, or claim registration, screening or synthesis without records.
 
 ## Evidence before conclusions
 

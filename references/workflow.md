@@ -26,6 +26,8 @@ For AI-assisted formulation, use [question frameworks](question-frameworks.md) a
 
 ## Evidence
 
+For literature reviews and related lessons, use the [nine review decisions](literature-review.en.md) or [繁體中文工作流](literature-review.zh-TW.md) at the requested scale. Connect each recommendation to the question, a checkable record and the conclusion it could change. Before treating two reports as independent evidence, check whether they describe the same participants or trial.
+
 For each material claim, inspect the best accessible source and retain an exact locator. Record what the source measured/reported and how far it answers the question. Check only consequential features: allocation, controls, confounding, unit of analysis, denominator/exclusions, missingness, units, statistic labels, uncertainty, and applicability.
 
 A narrative summary is not participant-level data. Metadata verifies existence/status, not every result. A paper reporting a mechanism does not make every link in the mechanism measured. When sources conflict, preserve the conflicting statements, check version/context/status, and state the remaining uncertainty rather than averaging prose.

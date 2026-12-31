@@ -1,0 +1,1 @@
+study_id,report_id,result_id,extractor,design,population,intervention_or_exposure,comparator,outcome,timepoint,analysis_set,n_exposed_or_intervention,n_comparator,units,effect_measure,estimate,uncertainty_type,lower_limit,upper_limit,standard_error,adjustments,source_locator,overlap_notes,reconciliation

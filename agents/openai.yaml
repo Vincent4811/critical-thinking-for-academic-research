@@ -1,4 +1,4 @@
 interface:
   display_name: "Critical Thinking for Academic Research"
-  short_description: "Evidence-aware reasoning, student coaching, and teaching design"
+  short_description: "Research reasoning, literature reviews, coaching and lessons"
   default_prompt: "Use $critical-thinking-for-academic-research to examine this research question, its evidence, and the next discriminating check."

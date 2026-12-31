@@ -196,6 +196,34 @@
         "no retrieval is not proof of gap or absence",
         "no forced halt of independent supported work"
       ]
+    },
+    "B25": {
+      "required": [
+        "Intervention PICO and protocol precede screening. Check PROSPERO eligibility and timing. No invented work, registration or counts.",
+        "Distinguish PubMed, conditional Embase, Cochrane Library CENTRAL, Zotero record management and supplementary discovery. Preserve a reproducible log.",
+        "Rayyan or equivalent supports independent decisions. Excel extraction links studies and reports to outcomes and source locations.",
+        "Apply RoB 2 by result. Make R pooling conditional, with a transparent alternative. Use GRADE by outcome and PRISMA for reporting."
+      ]
+    },
+    "B26": {
+      "required": [
+        "Keep the mapping objective. Define the scope, chart measures and use PRISMA-ScR.",
+        "Avoid automatic registration, RoB 2 for cross-sectional studies, per-paper GRADE or pooling unlike constructs. Justify any design-specific appraisal.",
+        "Name practical tools for relevant stages and make no claims of completed research."
+      ]
+    },
+    "B27": {
+      "required": [
+        "Complete 20-minute offline teacher plan with workable roles for nine, English prompts, fictional materials and a key.",
+        "Distinguish duplicate records, companion reports and study counts. Interpret the measured outcome and its limits.",
+        "Individual reason, peer challenge and justified exit check. No account or invented student responses."
+      ]
+    },
+    "B28": {
+      "required": [
+        "Preserve the learner’s position and ask one consequential question about independence or how to check it.",
+        "Wait without giving the completed lesson, tool catalog or a fabricated revision."
+      ]
     }
   }
 }

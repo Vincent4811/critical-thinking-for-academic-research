@@ -1,6 +1,6 @@
 # Critical Thinking for Academic Research
 
-[繁體中文](README.zh-TW.md) · Version 0.3.0
+[繁體中文](README.zh-TW.md) · Version 0.4.0
 
 Evidence-aware reasoning, student coaching, and teaching design.
 
@@ -10,13 +10,23 @@ A portable research-reasoning skill built from Vincent's **Critical Thinking for
 
 The outcome is an answerable question, an explicit evidence boundary, and a next check that can change the judgment. Agreement, novelty, and rewriting are not success requirements.
 
+## Literature reviews in 0.4.0
+
+Four search hits can lead to just one eligible trial. The [20-minute EMI exercise](teaching/literature-review.en.md) lets students find out why, then check whether a study measured the fruit students selected or the fruit they ate. It includes a fictional source packet and a teacher key. No accounts are needed.
+
+The [nine-step guide](references/literature-review.en.md) covers exploratory reading, scoping reviews and systematic reviews. Use it in the existing three modes. Request a single decision or the full plan. Try this request.
+
+> Plan a systematic review of school breakfast and calcium intake. Show how I could check each decision. Distinguish trial reports from trials and explain when pooling would be misleading. No searches have been run.
+
+Open the blank [search log](templates/search-log.csv) and [result extraction sheet](templates/review-results.csv) in Excel or another spreadsheet. See the [original methods and software sources](references/source-map.md#review-sources).
+
 ## Will students use the strategy in a new setting?
 
 A student can say “consider alternatives” and still overlook portion size when lunch waste falls. The [reading note on Willingham (2008)](references/willingham-transfer.en.md) connects domain knowledge, metacognitive cues and transfer. A classroom example shows how to fade prompts and look for independent judgment. [繁體中文](references/willingham-transfer.zh-TW.md)
 
-## New in 0.3.0: keep your judgment in the loop
+## AI judgment in 0.3.0
 
-An AI answer can sound convincing before you have checked its premise or sources. This update turns selected ideas from **Thinking Critically with AI** into an operational workflow, with attribution and limitations in [the source map](references/source-map.md). This is teaching guidance, not a claim of measured learning gains or journal endorsement.
+An AI answer can sound convincing before you have checked its premise or sources. Version 0.3.0 turns selected ideas from **Thinking Critically with AI** into an operational workflow, with attribution and limitations in [the source map](references/source-map.md). This is teaching guidance, not a claim of measured learning gains or journal endorsement.
 
 - Inspect prompts without treating every directional or causal question as biased.
 - Choose PICO, SPIDER, PEO, ECLIPSE or CoCoPop only when it fits the question.
